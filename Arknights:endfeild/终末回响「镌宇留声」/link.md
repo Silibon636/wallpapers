@@ -1,7 +1,6 @@
-> [!important] sum
-https://xiaoheihe.cn/app/bbs/link/198959535
-
-> show *means 4K restored
+> [!IMPORTANT] 
+> [sum](https://xiaoheihe.cn/app/bbs/link/198959535)
+> > show *means 4K restored
 
 ![Chen](https://imgheybox1.max-c.com/web/bbs/2026/12/09/61b2fb18796c3b544c1b875ef9db77e7.png)
 
