@@ -1,4 +1,5 @@
-> [!IMPORTANT] 
+> [!IMPORTANT]
+> [**origin SRC**](https://endfield.hypergryph.com/special/echoes-2027)
 > [sum](https://xiaoheihe.cn/app/bbs/link/198959535)
 > > show *means 4K restored
 
@@ -23,3 +24,5 @@
 ![*](https://bbs.hycdn.cn/image/common/20261128/6008857/6b0a769914e90376c8c22160_91c496d2.webp)
 
 ![KV](https://bbs.hycdn.cn/image/common/20261128/6008857/6b0a768e14e90376c8c2215f_96d20048.webp)
+
+![NEWS](https://imgheybox1.max-c.com/bbs/2026/11/26/6c56a60ead44facb424d1425c12bb48c.jpeg)
