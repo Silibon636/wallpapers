@@ -1,4 +1,4 @@
-> [!sum]
+> ![sum]
 https://xiaoheihe.cn/app/bbs/link/198959535
 
 > show *means 4K restored
